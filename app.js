@@ -853,7 +853,8 @@ async function loadKml() {
     <ul class="map-list" id="map-list"></ul></div>`;
   if (leafletOk && window.L) {
     map = L.map('map', {zoomControl:true, attributionControl:false}).setView([-34.598, -58.42], 12);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {attribution:'© OpenStreetMap · © CARTO', maxZoom:19}).addTo(map);
+    { const st = document.createElement('style'); st.textContent = '.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.9) saturate(.6)}.map-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}'; document.head.append(st); }
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>', maxZoom:19}).addTo(map);
     L.control.attribution({prefix:false, position:'bottomright'}).addTo(map);
     layers = places.map(p => L.marker(p.pts[0], {icon:L.divIcon({className:'', html:`<div class="pin pin--${p.cat.startsWith('Caf') ? 'cafe' : p.cat.includes('nacionales') ? 'nac' : 'mun'}"></div>`, iconSize:[26, 26], iconAnchor:[13, 26]}), title:p.name}).bindPopup(`<strong>${esc(p.name)}</strong><br>${esc(p.address)}`));
   } else { document.getElementById('map').hidden = true; }

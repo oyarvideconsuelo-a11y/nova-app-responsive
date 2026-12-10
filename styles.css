@@ -716,3 +716,8 @@ html[data-input="mouse"] .chip,html[data-input="mouse"] .group,html[data-input="
 .g-upload{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;cursor:pointer}
 .g-upload:focus-within{outline:3px solid var(--mandarina);outline-offset:3px}
 html[data-device="desktop"] .g-sec,html[data-device="tablet"] .g-sec{max-width:760px;margin-inline:auto;width:100%}
+/* el título del mapa queda para lectores de pantalla: la barra de arriba ya lo dice y se pisaba con los filtros */
+.map-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* mapa oscuro: se oscurece el mosaico de OpenStreetMap; los marcadores quedan con su color */
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.9) saturate(.6)}

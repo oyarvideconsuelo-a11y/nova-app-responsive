@@ -165,7 +165,7 @@ S.inicio = () => ({
   html:`<main class="screen screen--center screen--no-nav" id="contenido" tabindex="-1" style="gap:20px"><div class="glow glow--splash"></div><img class="logo logo--xl" src="logo.svg" alt=""><h1 class="wordmark">Nova<small>ayudante universitario</small></h1></main>`,
   setup(el) {
     const next = () => go(session() ? '#/menu' : '#/login');
-    const t = setTimeout(next, 2200);
+    const t = setTimeout(next, 800);
     cleanups.push(() => clearTimeout(t));
     el.addEventListener('click', () => { clearTimeout(t); next(); });
   }

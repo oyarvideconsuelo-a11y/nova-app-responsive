@@ -58,7 +58,7 @@ Plan de estudio · Sesión de estudio · Fechas importantes · Grupos de estudio
 
 ## Diseño
 
-Estética plana 2026. Hover, activo y foco usan colores sólidos al 100 %, sin tintas ni transparencias.
+Estética plana. Hover, activo y foco usan colores sólidos al 100 %, sin tintas ni transparencias.
 
 | Token | Valor |
 |---|---|
@@ -99,7 +99,3 @@ Los puntos marcados con `TODO(backend)` en `app.js` indican qué función reempl
 ## Contenido de ejemplo
 
 Los nombres, grupos, avisos, apuntes y preguntas (Economía 3 y 4, Derecho 2, Matemática) son inventados para mostrar cómo se ve cada pantalla. Hay que reemplazarlos al conectar datos reales.
-
-## Licencia
-
-BSD-2-Clause. Leaflet se distribuye con su propia licencia (BSD-2-Clause).

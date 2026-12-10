@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.basemaps.cartocdn.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#3A0A12">
+  <title>Cafés y bibliotecas de estudio · Nova</title>
+  <meta name="nova-route" content="#/mapa">
+  <meta name="claude:search" content="Nova, prototipo navegable de una app de ayudante universitario. Se puede iniciar sesión con una cuenta de prueba, usar un timer de estudio por bloques, cargar eventos en un calendario, entrar a grupos de estudio con foro y chat, y guardar apuntes. Diseño móvil plano en granate, cal y mandarina sobre negro."><meta name="description" content="Nova, tu ayudante universitario: prioridades, timer pomodoro, calendario, grupos de estudio y apuntes.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="device" id="app">
+  <div id="view"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<noscript><p style="padding:24px">Nova necesita JavaScript para funcionar.</p></noscript>
+<script src="entry.js"></script>
+<script src="security.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>

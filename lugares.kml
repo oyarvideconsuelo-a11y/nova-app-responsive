@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Dónde estudiar en Buenos Aires</name>
+  <description>Cafés para estudiar, bibliotecas nacionales y bibliotecas de la Ciudad. Las direcciones y horarios salen de fuentes públicas; las coordenadas son aproximadas.</description>
+  <Folder>
+    <name>Cafés para estudiar</name>
+    <Placemark>
+      <name>Mucho</name>
+      <description>Dirección: Conesa 2686, Coghlan. Wifi rápido, enchufes accesibles y mesa comunal.</description>
+      <ExtendedData><Data name="direccion"><value>Conesa 2686, Coghlan</value></Data><Data name="detalle"><value>Wifi rápido, enchufes accesibles y mesa comunal.</value></Data></ExtendedData>
+      <Point><coordinates>-58.475,-34.564,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Surry Hills (Palermo)</name>
+      <description>Dirección: Borges 1842, Palermo. Mesas espaciosas.</description>
+      <ExtendedData><Data name="direccion"><value>Borges 1842, Palermo</value></Data><Data name="detalle"><value>Mesas espaciosas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4297,-34.5857,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Surry Hills (Villa Crespo)</name>
+      <description>Dirección: Arévalo 2877, Palermo. Mesas espaciosas.</description>
+      <ExtendedData><Data name="direccion"><value>Arévalo 2877, Palermo</value></Data><Data name="detalle"><value>Mesas espaciosas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.44,-34.58,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Café Gutiérrez (Recoleta)</name>
+      <description>Dirección: Juan María Gutiérrez 2637, Recoleta. Wifi veloz y mesas cómodas.</description>
+      <ExtendedData><Data name="direccion"><value>Juan María Gutiérrez 2637, Recoleta</value></Data><Data name="detalle"><value>Wifi veloz y mesas cómodas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.402,-34.5835,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Café Gutiérrez (Caballito)</name>
+      <description>Dirección: Viel 582, Caballito. Wifi veloz y mesas cómodas.</description>
+      <ExtendedData><Data name="direccion"><value>Viel 582, Caballito</value></Data><Data name="detalle"><value>Wifi veloz y mesas cómodas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4357,-34.6174,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tueste</name>
+      <description>Dirección: Doblas 690, Caballito. Mesas cómodas.</description>
+      <ExtendedData><Data name="direccion"><value>Doblas 690, Caballito</value></Data><Data name="detalle"><value>Mesas cómodas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.433,-34.6162,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Siba</name>
+      <description>Dirección: Montañeses 2999, Belgrano. Mesas con enchufes.</description>
+      <ExtendedData><Data name="direccion"><value>Montañeses 2999, Belgrano</value></Data><Data name="detalle"><value>Mesas con enchufes.</value></Data></ExtendedData>
+      <Point><coordinates>-58.456,-34.5608,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Raíz</name>
+      <description>Dirección: Aguirre 1015, Villa Crespo. Café de especialidad.</description>
+      <ExtendedData><Data name="direccion"><value>Aguirre 1015, Villa Crespo</value></Data><Data name="detalle"><value>Café de especialidad.</value></Data></ExtendedData>
+      <Point><coordinates>-58.435,-34.5944,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Elsa</name>
+      <description>Dirección: El Salvador 5747, Palermo. Varias mesas.</description>
+      <ExtendedData><Data name="direccion"><value>El Salvador 5747, Palermo</value></Data><Data name="detalle"><value>Varias mesas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4358,-34.5875,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Vedra</name>
+      <description>Dirección: Vuelta de Obligado 2613, Belgrano. Barra con enchufes.</description>
+      <ExtendedData><Data name="direccion"><value>Vuelta de Obligado 2613, Belgrano</value></Data><Data name="detalle"><value>Barra con enchufes.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4569,-34.5596,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>La Noire (Colegiales)</name>
+      <description>Dirección: Virrey Loreto 3302, Colegiales. Varias mesas.</description>
+      <ExtendedData><Data name="direccion"><value>Virrey Loreto 3302, Colegiales</value></Data><Data name="detalle"><value>Varias mesas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4486,-34.5754,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>La Noire (Villa Crespo)</name>
+      <description>Dirección: Bonpland 1173, Villa Crespo. Varias mesas.</description>
+      <ExtendedData><Data name="direccion"><value>Bonpland 1173, Villa Crespo</value></Data><Data name="detalle"><value>Varias mesas.</value></Data></ExtendedData>
+      <Point><coordinates>-58.438,-34.5826,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hobby Café</name>
+      <description>Dirección: Guevara 91, Chacarita. Café de especialidad.</description>
+      <ExtendedData><Data name="direccion"><value>Guevara 91, Chacarita</value></Data><Data name="detalle"><value>Café de especialidad.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4551,-34.5897,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Clorindo (dentro de la Biblioteca Güiraldes)</name>
+      <description>Dirección: Talcahuano 1261, Recoleta. Café en el patio de una biblioteca de la Ciudad.</description>
+      <ExtendedData><Data name="direccion"><value>Talcahuano 1261, Recoleta</value></Data><Data name="detalle"><value>Café en el patio de una biblioteca de la Ciudad.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3866,-34.5946,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Bibliotecas nacionales</name>
+    <Placemark>
+      <name>Biblioteca Nacional Mariano Moreno</name>
+      <description>Dirección: Agüero 2502, Recoleta. Salas de lectura y hemeroteca.</description>
+      <ExtendedData><Data name="direccion"><value>Agüero 2502, Recoleta</value></Data><Data name="detalle"><value>Salas de lectura y hemeroteca.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3989,-34.5839,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Biblioteca Nacional de Maestros</name>
+      <description>Dirección: Pizzurno 953, Recoleta. Biblioteca nacional de educación.</description>
+      <ExtendedData><Data name="direccion"><value>Pizzurno 953, Recoleta</value></Data><Data name="detalle"><value>Biblioteca nacional de educación.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3925,-34.599,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Biblioteca del Congreso de la Nación</name>
+      <description>Dirección: Alsina 1835, Balvanera. Biblioteca del Congreso.</description>
+      <ExtendedData><Data name="direccion"><value>Alsina 1835, Balvanera</value></Data><Data name="detalle"><value>Biblioteca del Congreso.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3918,-34.6104,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Bibliotecas de la Ciudad</name>
+    <Placemark>
+      <name>Ricardo Güiraldes</name>
+      <description>Dirección: Talcahuano 1261, Recoleta. Lunes a viernes 10 a 20 h; sábados, domingos y feriados 10 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Talcahuano 1261, Recoleta</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 20 h; sábados, domingos y feriados 10 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3868,-34.5944,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Manuel Gálvez</name>
+      <description>Dirección: Av. Córdoba 1558, San Nicolás. Lunes a viernes 10 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Av. Córdoba 1558, San Nicolás</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.387,-34.5993,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cultura Parque de la Estación</name>
+      <description>Dirección: Pres. Perón 3326, Balvanera. Lunes a viernes 10 a 17 h; sábados, domingos y feriados 10 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Pres. Perón 3326, Balvanera</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 17 h; sábados, domingos y feriados 10 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4075,-34.608,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Casa de la Lectura y la Escritura</name>
+      <description>Dirección: Lavalleja 924, Villa Crespo. Lunes a viernes 10 a 20 h; sábados, domingos y feriados 10 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Lavalleja 924, Villa Crespo</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 20 h; sábados, domingos y feriados 10 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4358,-34.5986,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>BiblioSubte Plaza de Mayo</name>
+      <description>Dirección: Estación Plaza de Mayo (Línea A), Monserrat. Lunes a viernes 9 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Estación Plaza de Mayo (Línea A), Monserrat</value></Data><Data name="detalle"><value>Lunes a viernes 9 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.372,-34.6086,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Evaristo Carriego</name>
+      <description>Dirección: Honduras 3784, Palermo. Lunes a viernes 10 a 20 h.</description>
+      <ExtendedData><Data name="direccion"><value>Honduras 3784, Palermo</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 20 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4197,-34.5958,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Alfonsina Storni</name>
+      <description>Dirección: Venezuela 1538, Monserrat. Lunes a viernes 10 a 17 h.</description>
+      <ExtendedData><Data name="direccion"><value>Venezuela 1538, Monserrat</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 17 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3868,-34.613,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Joaquín V. González</name>
+      <description>Dirección: Suárez 408, La Boca. Lunes a viernes 10 a 17 h.</description>
+      <ExtendedData><Data name="direccion"><value>Suárez 408, La Boca</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 17 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.3626,-34.6355,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Baldomero Fernández Moreno</name>
+      <description>Dirección: Concepción Arenal 4206, Chacarita. Lunes a viernes 10 a 17 h.</description>
+      <ExtendedData><Data name="direccion"><value>Concepción Arenal 4206, Chacarita</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 17 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.451,-34.5909,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Leopoldo Lugones</name>
+      <description>Dirección: La Pampa 2215, Belgrano. Lunes a viernes 10 a 17 h.</description>
+      <ExtendedData><Data name="direccion"><value>La Pampa 2215, Belgrano</value></Data><Data name="detalle"><value>Lunes a viernes 10 a 17 h.</value></Data></ExtendedData>
+      <Point><coordinates>-58.4533,-34.5628,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>
